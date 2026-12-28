@@ -23,8 +23,8 @@ const client = new OpenAI({
 
 // ---------- Smart in-memory limits (safe for local demo) ----------
 const LIMITS = {
-  maxPerDay: 30,     // total OpenAI calls per day
-  maxPerMinute: 8,   // OpenAI calls per minute
+  maxPerDay: 150,     // total OpenAI calls per day
+  maxPerMinute: 15,   // OpenAI calls per minute
 };
 
 let dailyCount = 0;
@@ -134,7 +134,7 @@ and structured.
         { role: "system", content: systemInstruction },
         { role: "user", content: `CV TEXT:\n${cvText}\n\nQUESTION:\n${message}` },
       ],
-      max_output_tokens: 650, // cost control
+      max_output_tokens: 1000, // cost control
     });
 
     // Send response back to frontend
