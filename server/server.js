@@ -124,6 +124,14 @@ STRICT RULES:
     "I can only answer questions related to Karthik's
     professional profile and experience."
 
+11. Provide professional, technically detailed and structured
+answers based on the complexity of the question.
+
+For simple questions, provide concise answers.
+For technical, project-related or experience-based
+questions, provide comprehensive answers with relevant
+examples and bullet points from the CV.
+
 Keep responses professional, accurate, concise,
 and structured.
 `.trim();
