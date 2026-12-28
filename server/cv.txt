@@ -1,188 +1,312 @@
-Full Name: Talla Siva Karthik
-Preferred Name: Karthik
+KARTHIK TALLA - PROFESSIONAL PROFILE AND CHATBOT KNOWLEDGE BASE
+Last updated: 28 December 2026
 
-Personal Profile:
-A customer-focused and results-driven IT professional with a strong interest in Cloud Computing, CRM, and technical solution delivery across diverse industries including Financial Services. Skilled at quickly adapting in fast-paced environments and passionate about helping organisations unlock value through AI, LLMS, automation, data-driven insights, and scalable solutions. Recognised for strong communication and stakeholder engagement, with a track record of building trust and delivering successful outcomes through collaborative problem-solving. Brings a proactive mindset to continuous learning and development, while also mentoring peers and sharing knowledge to uplift team capability. Keen to contribute technical expertise in Automation, AI, LLMs, API integration, cloud platforms, and system observability to support customer success and long-term growth.
+1. PROFESSIONAL IDENTITY AND CONTACT
 
+Full name: Talla Siva Karthik (also known as Karthik Talla).
+Preferred name: Karthik.
+Current employer: Virtusa.
+Current designation: Senior Lead Software Engineer.
+Current project experience: IRONMAN - AI-enabled Enterprise ITSM, Zendesk Platform Transformation and Automation.
+Professional experience: Approximately 9 years (8+ years) in enterprise application support, production engineering, technical integrations, automation, AI implementation and service operations, beginning in October 2017.
+Location: Hyderabad, Telangana, India.
+Preferred job location: Hyderabad. Work model and shift requirements can be discussed with the recruiter; do not promise relocation or immediate availability without confirmation.
+Professional website: https://karthiksiva-cv.netlify.app/index.html
+GitHub: https://github.com/karthiksivt
+Personal email: karthiksivt@gmail.com
 
-Summary:
-Technical Support Engineer with 7 Years of experience in SaaS support, APIs, and integrations.
-A customer-focused and results-driven IT professional with experience delivering reliable technical solutions in fast-paced environments.
-Strong interest in Cloud Computing, CRM platforms, and scalable system design across diverse industries, including Financial Services.
-Passionate about leveraging AI, LLMs, and automation to solve real-world business challenges.
-Skilled in translating complex technical concepts into clear, actionable outcomes for stakeholders.
-Experienced in API integrations, system troubleshooting, and end-to-end solution delivery.
-Highly adaptable and effective in dynamic, high-growth environments.
-Recognised for strong communication skills and collaborative problem-solving.
-Proven ability to build trust and maintain positive stakeholder relationships.
-Hands-on experience using data-driven insights to improve operational efficiency.
-Proactive in identifying automation and process optimisation opportunities.
-Committed to continuous learning in cloud platforms and emerging technologies.
-Strong customer-success mindset aligned with long-term business goals.
-Comfortable working cross-functionally with engineering, product, and business teams.
-Actively mentors peers and shares knowledge to uplift overall team capability.
-Driven to contribute technical expertise that supports innovation, growth, and customer success.
+Target roles: Senior/Lead Application Support Engineer, L2/L3 Production Support Engineer, Technical Support Lead, Zendesk Engineer, Zendesk Implementation Consultant, AI Support Engineer, Platform Engineer, Enterprise Integration Engineer, Automation Engineer (AMS), Technical Service Delivery Lead, Service Delivery Manager, Observability Engineer (application operations focus), Solution Engineer and Technical Consultant. Karthik is open to discussing roles that align with his actual experience and transferable skills.
 
+2. PROFESSIONAL SUMMARY
 
-Work Experience:
-Senior Support Engineer at Narvar.
-Worked from Feb 2022 to Jan 28th 2026
+Karthik is a customer-focused senior technology professional with experience across eCommerce, healthcare, retail, banking, telecommunications and enterprise IT service management. His career developed from technical support and infrastructure/application troubleshooting to enterprise SaaS ownership, L2/L3 production engineering, stakeholder management, AI-driven platform implementation, API integrations and operational automation.
 
-Below are the roles and responsibilities in Narvar:
+He combines hands-on technical investigation with service ownership, customer communication and cross-functional delivery. He has worked with distributed applications, REST/SOAP integrations, webhooks, SQL, cloud logs, application monitoring, ticketing platforms and scripting to diagnose incidents, restore services, improve operational efficiency and prevent repeat failures.
 
-	•	Implement AI-driven capabilities within Zendesk, including automated first responses, intelligent ticket deflection, and ticket pattern analysis to reduce support load and improve response times.
-	•	Integrated an internal AI tool (Torvalds AI) with Zendesk, Slack, and Confluence to enhance support workflows, knowledge discovery, and documentation accessibility.
-	•	Designed and implemented automated Zendesk ticket routing workflows using n8n, improving ticket categorisation accuracy and reducing manual intervention.
-	•	Analyse support ticket trends and patterns to identify recurring issues, automation opportunities, and areas for product or process improvement.
-	•	Mentor junior engineers, particularly in debugging using SQL, APIs, and scripting, while promoting best practices for incident management, observability, and technical ownership.
-	•	Create and maintain comprehensive technical documentation, including troubleshooting runbooks, monitoring frameworks, AI-assisted workflows, and proactive alerting strategies.
-	•	Build and maintain scripting and automation tools using Python and JavaScript to streamline diagnostics, monitoring, and operational workflows.
-	•	Design, develop, and maintain Snowflake SQL dashboards to support proactive monitoring, performance optimisation, and data-driven decision-making.
-	•	Maintain high ticket productivity while ensuring SLA compliance, actively managing incidents and service requests using ITIL-aligned processes and internal tooling.
-	•	Act as a strong customer advocate internally, partnering with Product and Engineering teams to influence product enhancements aligned with customer needs and evolving environments.
-	•	Perform regular operational and technical reviews, delivering tailored recommendations and supporting change management to help customers reduce risk and improve outcomes.
-	•	Coordinate cross-functionally with Sales, Implementation, Engineering, Product, and Support teams to drive timely resolution of complex technical issues and continuous service improvement.
-	•	Lead technical workshops, enablement sessions, and knowledge-sharing initiatives for customers and internal teams to support smooth adoption and effective use of solutions.
-	•	Conduct thorough root cause analysis (RCA) for recurring and complex issues, implementing preventative measures to improve system reliability and minimise customer impact.
-	•	Leverage GCP logs, diagnostic tooling, and observability platforms such as Splunk to perform deep troubleshooting, trend analysis, and anomaly detection across distributed systems.
-	•	Deliver proactive services focused on improving IT operational health, strengthening observability, reducing incident frequency, and maintaining high customer satisfaction.
-	•	Serve as the primary technical point of contact for assigned EMEA accounts, owning the end-to-end technical relationship and acting as the escalation lead for high-severity and business-critical issues.
-    .   Troubleshooting data integration issues with server-to-server web services in SOAP, REST-based API's (JSON and XML) and using Splunk and API's to carry out investigative testing in Postman API development tool.
+His most recent experience at Virtusa includes end-to-end implementation of Zendesk-based service management and AI workflows, conversational agents, Agent Assist, knowledge migration, secure OAuth integrations, event-driven automation, KPI reporting, production testing and collaboration with cloud and AI engineering teams. His experience at Solventum adds healthcare application support, ServiceNow AI Agents, enterprise workflow automation and integration troubleshooting. At Narvar he supported enterprise eCommerce and post-purchase platforms, owned complex technical escalations and helped improve observability, customer outcomes, SLA performance and support automation.
 
+He is interested in combining technical expertise with service delivery, platform governance, continuous improvement and AI-enabled operations.
 
+3. EMPLOYMENT HISTORY (REVERSE CHRONOLOGICAL ORDER)
 
-- Support Engineer at Digiee IT Networks from Oct 2020 to Feb 2022.
-Below are the roles and responsibilities in Digiee IT Networks:
+Virtusa | Senior Lead Software Engineer | July 2026 - Present
+Solventum | Technical Service Analyst | April 2026 - 27 July 2026
+Narvar | Senior Technical Support Engineer | February 2022 - January 2026 (last working day approximately 28 January)
+DIGEE IT NETWORKS | Technical Support Engineer | October 2020 - February 2022
+Diebold Nixdorf | Technical Support Engineer | October 2019 - October 2020
+Tech Mahindra | Technical Support | October 2017 - October 2019
 
-	•	Collaborated closely with Product Managers and UX teams to ensure smooth deployment, stability, and performance of new product features.
-	•	Monitored and supported web applications built using Python, Django, Flask, and JavaScript, ensuring high availability and a seamless user experience.
-	•	Acted as a primary responder to customer-reported issues, performing detailed root cause analysis and coordinating with Engineering teams for timely and effective resolution.
-	•	Proactively contributed to system reliability and scalability improvements through feedback loops, automation initiatives, and process enhancements.
-	•	Supported continuous integration and deployment workflows to maintain release quality and minimise production issues.
-	•	Identified performance bottlenecks and optimisation opportunities across application and infrastructure layers.
-	•	Worked cross-functionally with Engineering, Product, and Design teams to align technical outcomes with business goals.
+4. VIRTUSA - IRONMAN PROJECT
 
+Role: Senior Lead Software Engineer / Zendesk Engineer.
+Domain: Global enterprise ITSM, AI-enabled IT service desk, platform transformation.
+Responsibilities: Technical solution implementation, Zendesk configuration, integration engineering, automation development, production validation, stakeholder coordination, service management and knowledge engineering.
 
-- Support Engineer at Diebold Nixdorf( Banking applications) from Oct 2019 to Oct 2020.
+4.1 Zendesk implementation and platform administration
 
-Below are the roles and responsibilities in Diebold Nixdorf:
+- Translated business and service desk requirements into working Zendesk configurations, with emphasis on reliable deployment, user experience, operational governance and maintainability.
+- Configured Zendesk ticket forms, custom fields, brands, groups, views, business rules, triggers, automations, routing, permissions and Help Center settings.
+- Designed and maintained service request categories and subcategories, conditional field behaviour and structured ticket intake.
+- Worked on mandatory field requirements such as category, region, impact, urgency and relevant issue attributes while validating API and email-generated tickets.
+- Improved priority mapping and incident categorisation, including handling non-applicable impact values and updating dependent business rules.
+- Worked on rationalising ticket forms, staging/test configuration, production brand visibility and service desk queues.
+- Supported first-contact resolution (FCR) measurement, L1-to-L2 escalation information, agent workflows and structured escalation reasons.
+- Reviewed interactions between triggers, ticket status changes, assignments, priority calculation, notification logic and routing.
+- Used production-safe testing approaches, controlled test brands, smoke testing, UAT trackers, test evidence and phased configuration changes. Avoided disruptive changes to live service desk operations.
 
-	•	Tracked, documented, and maintained software and network system functionality across internal and external environments, ensuring system stability and operational continuity.
-	•	Identified opportunities to improve engineering productivity through better documentation, process improvements, and tooling enhancements.
-	•	Executed server-side scripts to analyse application and system logs, supporting issue diagnosis and performance troubleshooting.
-	•	Investigated and resolved basic front-end bugs, providing clear code snippets and fixes to improve UI functionality and user experience.
-	•	Analysed network and system metrics, including network usage patterns, disk space availability, and overall server health.
-	•	Supported proactive monitoring and maintenance efforts to prevent incidents and ensure reliable system performance.
-	•	Collaborated with engineering teams to communicate findings, recommend improvements, and assist with issue resolution.
+4.2 Conversational AI and intelligent service request handling
 
-Key Skills
+- Implemented and configured Zendesk Messaging AI agents/chatbot workflows for enterprise service desk use cases.
+- Designed multi-category intent flows including account management, password reset, account lock, hardware support, onboarding and software-related support.
+- Implemented conditional paths, subcategory mapping, dynamic question collection, regional mapping, impact assessment and mandatory data collection.
+- Mapped chat intake data into structured Zendesk tickets, including subject, description, custom fields and routing attributes.
+- Validated automated ticket creation, appropriate destination queues, escalation paths, end-user confirmations and ticket reference communication.
+- Supported chatbot UAT, category validation, regression testing and production smoke tests.
+- Worked on automated email-based resolution flows for common requests using knowledge-grounded troubleshooting recommendations, requester feedback and human intervention when automated resolution was insufficient.
+- Enabled Agent Assist capabilities to provide contextual knowledge recommendations and AI-assisted response support to service desk engineers.
+- Worked on improving knowledge coverage, reducing repetitive manual work, enabling self-service and maintaining appropriate human escalation safeguards.
 
+4.3 Enterprise AI assistant and knowledge integration
 
-Technical Skills
-Software Packages: SQL Management Studio, Splunk, Postman API Tool, Elastic, Tableau, ServiceNow, Android Studio, Zendesk,  ServiceNow , Eclipse Development, G-Suite, Technical Skills: SQL (Intermediate), Splunk (Intermediate), Elastic Search (Intermediate), API (REST & SOAP) (Intermediate), Linux/Unix HTML, CSS (Intermediate), JavaScript (Intermediate), XML (Intermediate), VBA (Basic), Java (Basic), R Programming (Basic), SAP Sybase (Basic), Shell Scripting (Basic), Python (Intermediate), Understanding of WDesk (Chains and journeys), Webhooks, AWS, GCP, Application Support, Product Support
-Flask (Intermediate), Root Cause Analysis, Issue Resolution, Monitoring, Continuous Integration, Performance Optimisation, Cross-functional Collaboration, APIs (REST, JSON), Node.js(Intermediate), Git(Intermediate) and GitHub(Intermediate), Technical Support, n8n (Intermediate), Datadog ( Basic) , Retool (Basic), Docker( Basic), Kubernetes( Basic ), GitHub Actions ( Basic)
+- Contributed to integration of the Ask IRONMAN enterprise AI assistant with Zendesk ticketing and knowledge resources.
+- Worked with AI engineering and cloud teams on Zendesk API access, authentication, required ticket fields, payload validation and secure integration.
+- Collaborated on metadata-driven knowledge ingestion, access-aware retrieval requirements, public versus restricted knowledge visibility and role-based accessibility considerations.
+- Configured Zendesk article lifecycle webhook integration for incremental knowledge ingestion, including requirements for create, update, publish, unpublish and deletion events.
+- Coordinated validation of the receiving endpoint with the integration team. The webhook configuration was completed; upstream endpoint activation and end-to-end ingestion validation were dependencies, not a confirmed completed production rollout.
+- Understands how a webhook-driven incremental ingestion pattern can reduce the need for repeatedly processing entire knowledge bases.
+- Understands RAG concepts including document ingestion, text extraction, chunking, overlap, embeddings, vector search, metadata filtering, top-k retrieval, reranking and grounded response generation. These are technical concepts and learning areas; do not claim ownership of an enterprise vector database or production RAG pipeline where not documented.
 
-Achievements:
-	•	Implemented AI-powered workflows in Zendesk to deliver intelligent first responses, significantly improving initial response time and customer experience.
-	•	Designed and deployed region-based automated ticket routing, ensuring faster assignment to available engineers and improving SLA adherence across global support teams.
-	•	Acted as a consistent technical point of contact for enterprise and churn-risk retailers, building trust through regular interactions and proactive issue management.
-	•	Reduced overall ticket resolution and closure times by enabling self-serve support through automated responses enriched with relevant documentation and knowledge base links.
-	•	Improved ticket deflection rates by analysing recurring ticket patterns and integrating AI-driven recommendations into support workflows.
-	•	Strengthened customer retention by proactively identifying risk signals and collaborating with internal teams to address issues before escalation.
-	•	Enhanced operational efficiency by minimising manual triage and repetitive support tasks through automation and workflow optimisation.
-    •	Automated the data deletion process, reducing manual effort, minimising errors, and ensuring faster and more reliable compliance with customer and regulatory requests.
-    •	Increased operational efficiency by eliminating repetitive manual tasks through targeted automation and workflow optimisation.
+4.4 Authentication, APIs and secure enterprise integration
 
+- Worked with REST APIs, JSON payloads, HTTP methods, status codes, custom fields, webhooks and API troubleshooting using Postman.
+- Implemented OAuth 2.0 client credentials authentication with dedicated service accounts for machine-to-machine integrations.
+- Migrated automation integrations from personal API credentials to application-based authentication and service-account ownership, reducing dependency on individual user accounts.
+- Worked on secure integration access for internal automation and the enterprise AI assistant, coordinating credential handling with Azure/cloud teams and Azure Key Vault.
+- Validated authentication, token access, permissions, payload schemas, required ticket fields and integration behaviour.
+- Understands OAuth scopes, access tokens, least privilege, secret rotation, secure storage, service accounts and the distinction between authentication and authorization. Never disclose actual keys, tokens, credentials, endpoints or internal configuration identifiers.
+- Worked on Power Automate ownership migration and operational handover to improve long-term supportability.
 
-Work shifts and availability:
-I stay at hyderabad( India)
-available for remote work in any timezone.
-Comfortable to work in weekend shifts
-available for relocation.
+4.5 Automation, data extraction and KPI reporting
 
-Mobile: +91 6305731657
-Website: https://karthiksiva-cv.netlify.app/index.html
-Email: Karthiksivt@gmail.com
-Professional Summary:
-Senior Technical Support Engineer with 7 years of experience owning complex L2/L3
-production issues for enterprise SaaS support operations and eCommerce platforms.
-Known for reducing resolution time and improving incident quality through AI-assisted
-triage, thorough investigation, and strong escalation ownership. Regularly trusted by
-enterprise customers to lead critical calls, technical deep-dives, and mitigation planning,
-while working closely with Engineering, DevOps, and Product teams to prevent repeat
-issues, reduce churn risk, and improve long-term platform reliability.
-Technical Stack:
-AI-assisted support tooling, LLM-powered ticket triage, first-response automation,
-workflow automation (n8n), event-driven automation, AWS, Google Cloud Platform (GCP),
-cloud logging, DataDog, log-based observability, API logs, Snowflake, Zendesk, REST
-APIs, webhook, SDK integrations, SQL analytics, Python, Flask applications, JavaScript
-services, DevOps collaboration, Jira, ITIL-based incident management, enterprise SaaS
-platforms, eCommerce systems, high-availability production environments.
-Technical Skills:
-Incident triage (AI-assisted), first-response automation, workflow automation (n8n), L2/L3
-incident management, production troubleshooting, root cause analysis (RCA), log
-investigation, cloud observability (DataDog, GCP Logging), API debugging, REST
-integrations, webhook validation, SDK integration support, SQL querying (Snowflake),
-data validation, Python scripting and automation, escalation management, runbooks and
-troubleshooting documentation, post-incident reviews, proactive monitoring, enterprise
-customer support, technical demos and customer walkthroughs, churn risk mitigation,
-cross-functional collaboration (Engineering, DevOps, Product), HTML, CSS, JavaScript
-troubleshooting.
-Certifications:
-Microsoft: Introduction to Programming Using Python
-Achievements:
-• Implemented AI automation in support workflows.
-• Consolidated global knowledge base reducing engineering load.
-• Automated Data Compliance (PII) through Zendesk API.
-Experience:
-Narvar
-Senior Technical Support Engineer: ( Feb 2022 - Jan 2026 )
-• Served as L2/L3 technical owner and primary technical lead for global enterprise
-eCommerce customers, supporting high-traﬃc post-purchase and returns
-platforms under strict SLA, uptime, and CSAT expectations.
-• Led the implementation and adoption of AI-assisted first-response workflows
-(Torvalds AI), improving ticket triage accuracy, reducing initial response time, and
-accelerating overall resolution for complex incidents.
-• Acted as a technical escalation point and senior decision-maker, guiding junior
-engineers during active incidents and driving issues to resolution without
-unnecessary engineering escalations.
-• Designed and standardised structured ticket documentation and investigation
-summaries, ensuring every case clearly captured context, root cause, remediation
-steps, and follow-up actions, Significantly improving knowledge reuse and cross-
-team handoﬀs.
-• Performed advanced production troubleshooting using GCP Cloud Logging,
-DataDog, Snowflake, API logs, and SQL analysis to identify performance
-bottlenecks, data mismatches, and integration failures.
-• Owned and resolved complex REST API, webhook, and Shopify Plus integration
-issues, collaborating directly with Engineering and DevOps teams through Jira to
-drive permanent fixes.
-• Led enterprise customer calls, technical deep-dives, and product demos,
-translating complex system behaviour into clear business impact and mitigation
-strategies to reduce churn risk.
-• Proactively identified recurring production issues through log analysis and root
-cause analysis (RCA), influencing long-term platform stability and reliability
-improvements.
-• Supported and monitored production services built with Python and JavaScript,
-ensuring availability, scalability, and operational resilience.
-• Partnered closely with Product, Customer Success, and Engineering teams to
-assess technical risk, influence roadmap prioritizations, and retain high-value
-enterprise customers.
-• Improved incident response playbook, alerting strategies, and monitoring visibility,
-contributing to overall operational excellence and reduced repeat incidents.
-DIGEE IT NETWORKS
-Technical Support Engineer: ( Oct 2020 - Feb 2022 )
-• Monitored and supported web applications built with Python, Flask, and JavaScript,
-ensuring high availability.
-• Handled customer-reported issues, performed root cause analysis and coordinated
-with engineering for timely resolutions.
-• Collaborated with product managers and UX teams to ensure smooth deployment and
-performance of new product features.
-Diebold Nixdorf
-Technical Support Engineer: ( Oct 2019 - Oct 2020 )
-Tech Mahindra
-Technical Support: ( Oct 2017 - Oct 2019 )
-Education
-Bachelor Of Engineering - B Tech Computer Science
+- Developed Microsoft Teams-based Zendesk KPI assistants using Power Automate, REST APIs and webhooks.
+- Enabled users to request created/solved ticket counts, status breakdowns and operational information using natural-language or keyword-based queries.
+- Improved query parsing, synonym handling and report logic, and worked on SLA-breach reporting by agent.
+- Built event-driven workflows for ticket lifecycle events, categorisation, notifications, data collection, SLA monitoring and operational reporting.
+- Developed Python scripts for scheduled Zendesk data extraction, ticket exports, document generation, knowledge migration and data processing.
+- Used Microsoft Azure Automation for scheduled execution and operational automation, including daily reporting and backfill scenarios.
+- Worked on Microsoft Teams integrations, Power Automate flows, webhook-based events and API-driven automation.
+- Understands retries, idempotency, scheduling, pagination, logging, error handling, validation and monitoring of automated workflows. Specific implementation depth varies by project.
 
+4.6 Knowledge engineering and Help Center transformation
 
+- Automated migration of more than 25 enterprise knowledge articles from a legacy knowledge repository into Zendesk using Python and REST APIs.
+- Worked on extracting content, preserving structure, mapping destination categories and sections, and validating migrated knowledge articles.
+- Developed knowledge-gap documentation and contributed to improvements in knowledge coverage for AI-assisted ticket resolution.
+- Customised Zendesk Help Center navigation using HTML, CSS and JavaScript to separate employee-facing and agent-facing knowledge experiences.
+- Worked on categorisation, discoverability and documentation usability while accounting for access restrictions.
+- Assisted on designing knowledge governance, article lifecycle management, role-based access requirements and documentation quality improvement.
+- Focused on reducing dependency on manual support and engineering teams by making troubleshooting information more accessible.
 
+4.7 SLA management, operational governance and stakeholder delivery
+
+- Configured SLA policies for priority-based response and resolution targets, aligned with multi-region support operating hours. Understands how to distinguish response SLA, resolution SLA and agent work time, as well as the need to validate business-hour calculations, pause conditions and SLA exceptions.
+- Worked with business schedules, SLA metrics, agent work time, and pause conditions appropriate to ticket status.
+- Reviewed ticket lifecycle, prioritisation, pending/on-hold dependencies, escalation handling, response tracking and breach reporting.
+- Collaborated with service desk, transformation, AI integration, cloud, engineering and business stakeholders on requirements, feasibility, testing, release readiness and documentation.
+- Maintained UAT trackers, configuration documentation, weekly business updates, technical demos and handover information.
+- Coordinated dependencies across teams and communicated work completed, work under validation, open issues and next steps.
+- Contributed to technical delivery from initial requirements and solution configuration through implementation and testing. No claim of formal overall programme ownership or budget responsibility.
+
+5. SOLVENTUM - HEALTHCARE APPLICATION SUPPORT
+
+Role: Technical Service Analyst, April 2026 - July 2026.
+Domain: Enterprise healthcare software, clinical documentation and medical coding-related workflows.
+
+- Provided advanced technical support for enterprise healthcare applications, troubleshooting production issues affecting clients, integrations, product workflows and platform performance.
+- Supported healthcare application workflows associated with 360 Encompass, which helps healthcare users work with patient-related documentation and medical coding information.
+- Investigated application errors, data-related problems and workflow failures through logs, technical analysis and collaboration with product and engineering teams.
+- Acted as an escalation point for complex incidents, performed root cause analysis, coordinated technical resolution and communicated progress to relevant stakeholders.
+- Supported API-based integrations and enterprise service management workflows.
+- Designed and automated repetitive operational workflows using Microsoft Power Automate.
+- Implemented or contributed to AI-assisted ticket handling workflows using ServiceNow AI Agents to automate common support tasks and improve support productivity.
+- Improved operational documentation, incident handling, standardisation and visibility.
+- Understands the importance of confidentiality, controlled access, auditability and data integrity in healthcare applications. Does not claim ownership of regulated clinical trial systems, GxP validation or EDC products unless separately verified.
+- Transferable ETL understanding: validate source data, extraction results, transformations and target records; investigate mapping failures, missing identifiers, duplicate records and data reconciliation problems. This is troubleshooting knowledge, not a claim of building a clinical ETL platform.
+
+6. NARVAR - GLOBAL ECOMMERCE AND SAAS PRODUCTION SUPPORT
+
+Role: Senior Technical Support Engineer, February 2022 - January 2026.
+Domain: Enterprise SaaS, post-purchase experience, order tracking, returns, notifications and retailer integrations.
+
+- Served as a senior L2/L3 technical owner and escalation lead for global enterprise eCommerce customers, including EMEA accounts.
+- Supported business-critical, high-availability customer-facing applications with strict service level, uptime and customer satisfaction expectations.
+- Investigated failures in order data, shipment tracking, returns, notification workflows, carrier interactions, API integrations and customer-facing functionality.
+- Diagnosed REST and SOAP API integrations, JSON/XML payloads, server-to-server communication, webhooks, SDK integration issues and Shopify Plus integrations.
+- Used Postman, GCP Cloud Logging, Datadog, Splunk, Snowflake SQL, API logs and application logs to isolate faults and analyse data.
+- Traced order-related and integration problems through identifiers, timestamps, request/response payloads and downstream data flow.
+- Developed and maintained SQL queries and Snowflake dashboards for operational analysis, proactive monitoring and investigation.
+- Built Python and JavaScript scripts to streamline diagnostics, monitoring, data handling and operational workflows.
+- Led or contributed to AI-assisted first-response and ticket-triage workflows using internal AI tooling (Torvalds AI), Zendesk and knowledge integrations.
+- Integrated support tooling with Zendesk, Slack and Confluence to improve knowledge discovery and support workflows.
+- Designed automated ticket-routing workflows using n8n, including region-based categorisation and assignment.
+- Analysed recurring incidents, ticket patterns and automation opportunities to improve ticket deflection and operational effectiveness.
+- Acted as a mentor and senior escalation point for junior engineers, helping with SQL, API debugging, scripting, incident ownership and documentation.
+- Coordinated cross-functional resolution with Product, Engineering, DevOps, Customer Success, Sales and Implementation teams through Jira and other collaboration tools.
+- Led enterprise customer calls, technical walkthroughs, workshops, incident reviews and mitigation planning.
+- Supported enterprise customer retention by identifying recurring issues, managing escalation risk and communicating technical findings in business language.
+- Documented investigation steps, root cause, workarounds, long-term remediation and known issues through runbooks and structured ticket notes.
+- Automated personal-data deletion workflows through Zendesk APIs to reduce manual effort and improve operational consistency in approved compliance processes.
+- Supported production services built with Python and JavaScript, and worked on proactive alerting, log-based observability and incident response improvement.
+
+Example - major production incident:
+Karthik has described a critical eCommerce incident involving an expected order API attribute that was missing. His approach involved identifying the business impact, meeting the initial response SLA, reviewing API data and logs, coordinating stakeholders on a shared incident ticket and bridge call, tracking the remediation, keeping affected stakeholders informed, and documenting follow-up actions. This demonstrates structured incident management, investigation, escalation and communication. Exact incident duration, impact volume and resolution metrics are not confirmed. Do not invent quantitative outcomes.
+
+7. DIGEE IT NETWORKS - WEB APPLICATION SUPPORT
+
+Role: Technical Support Engineer, October 2020 - February 2022.
+
+- Supported web applications built with Python, Django, Flask and JavaScript.
+- Monitored availability and application health, investigated user-reported issues and coordinated resolution with engineering teams.
+- Performed root cause analysis, log investigation, frontend troubleshooting, API validation and data-related troubleshooting.
+- Worked with Product Managers, UX teams, Engineering and business stakeholders to support feature deployments and stable operations.
+- Contributed to release quality, operational workflows, continuous integration and deployment support, and application reliability.
+- Identified performance issues and potential automation opportunities across application and infrastructure layers.
+- Helped communicate product issues and workaround information to customers, contributing to customer satisfaction and churn-risk management.
+
+8. DIEBOLD NIXDORF - BANKING TECHNOLOGY SUPPORT
+
+Role: Technical Support Engineer, October 2019 - October 2020.
+
+- Supported banking-related applications, POS/ATM technology environments and software or system updates.
+- Investigated application, network and infrastructure-related issues using logs, monitoring information and basic scripting.
+- Tracked software and network system functionality, system health, disk availability and operational stability.
+- Supported Linux/Bash-based deployment and validation activities for ATM software updates, subject to established security, change and deployment procedures.
+- Worked within ITIL/ITSM-aligned incident and service management processes.
+- Documented investigations, coordinated fixes with engineering teams and identified operational process improvements.
+- Supported basic frontend issue investigation and technical documentation.
+- Understands the importance of availability, controlled change, security patching and timely incident resolution in financial services environments.
+
+9. TECH MAHINDRA - TELECOMMUNICATIONS AND TECHNICAL SUPPORT
+
+Role: Technical Support, October 2017 - October 2019.
+Account/domain: Telecommunications (Telstra).
+
+- Built a foundation in IT technical support, enterprise networking concepts, Java-based web application support and troubleshooting.
+- Investigated connectivity and Java web application-related issues, supported UI updates and initial triage, and escalated to appropriate technical teams.
+- Worked with ticketing processes, customer communication, incident resolution, documentation and operational support procedures.
+- Developed foundational understanding of network connectivity, application dependencies, service availability, customer impact and structured technical investigation.
+- This role established the technical support, communication and troubleshooting foundation for subsequent SaaS and production engineering roles.
+
+10. TECHNICAL SKILLS AND KNOWLEDGE
+
+AI and intelligent automation:
+Generative AI applications, LLM-powered automation, conversational AI, intent-based workflows, Zendesk AI agents, Agent Assist, ServiceNow AI Agents, AI-assisted first response, intelligent ticket triage, self-service, knowledge-grounded responses, human-in-the-loop escalation, prompt design fundamentals, RAG and agentic workflow concepts.
+
+Enterprise platforms and integrations:
+Zendesk administration and implementation, Help Center, Messaging, triggers, automations, forms, groups, routing, SLA policies, ServiceNow support workflows, REST APIs, SOAP, HTTP, JSON, XML, webhooks, SDK support, OAuth 2.0 client credentials, Postman, service accounts, Azure Key Vault integration collaboration, API authentication, pagination, API troubleshooting and event-driven workflows.
+
+Programming and automation:
+Python scripting and automation, SQL, JavaScript, HTML, CSS, Flask, Django application support, Node.js/Express fundamentals and hands-on personal chatbot development, Microsoft Power Automate, n8n, Azure Automation, Git, GitHub, API-based data processing, scheduled jobs and data extraction. Basic familiarity with Java, shell scripting, VBA, R and SAP Sybase from prior skill profile.
+
+Cloud and application observability:
+Hands-on application troubleshooting using GCP Cloud Logging, Datadog, Splunk, API and application logs, Snowflake SQL data analysis and monitoring dashboards. Hands-on Azure Automation for scheduled workflows; collaboration on Azure Key Vault integration. Familiarity with AWS cloud concepts, GCP services, Azure cloud concepts, Linux/Unix commands, Elasticsearch/Elastic, and cloud-based application architectures. Docker, Kubernetes and GitHub Actions: basic familiarity, not advanced platform administration.
+
+Data and databases:
+SQL joins, filtering, aggregation, data comparison, query-based troubleshooting, relational database concepts, Snowflake, SQL Management Studio familiarity, data integrity and validation, reconciliation, structured JSON/XML, extraction and transformation concepts, and operational reporting.
+
+Production engineering:
+L2/L3 support, incident triage, RCA, service restoration, API debugging, log investigation, proactive monitoring, SLA compliance, performance investigation, escalation management, runbooks, post-incident reviews, change validation, production smoke tests, UAT and defect coordination.
+
+Supporting tools:
+Jira, Confluence, Slack, Microsoft Teams, Excel, Zendesk, ServiceNow, Postman, GitHub, Splunk, Datadog, Snowflake, GCP Cloud Logging, Power Automate and Azure Automation. Basic or previous familiarity with Tableau, Retool, WDesk workflow concepts, Android Studio and Eclipse.
+
+11. CLOUD LOGGING, OBSERVABILITY AND PRODUCTION TROUBLESHOOTING
+
+Karthik's strongest observability experience is application-level production troubleshooting rather than standalone infrastructure or observability-platform administration.
+
+- Cloud logging: Search and filter application logs by time range, severity, resource/service, customer identifier, correlation ID, request ID, order ID and error messages.
+- API investigation: Compare request payloads, response codes, endpoint behaviour, timestamps, latency, missing attributes, authentication results and downstream processing.
+- Metrics and monitoring: Understand error rate, request volume, latency, availability, throughput, saturation and resource health; use dashboard trends to assess abnormal behaviour.
+- Log correlation: Trace relevant events across application, integration and downstream services, comparing successful and failed transactions.
+- Data validation: Use SQL and Snowflake to validate whether expected records, identifiers, status changes and attributes exist and whether ingestion or integration results are consistent.
+- Alert analysis: Review alert context, assess severity and business impact, differentiate transient failures from recurring issues, identify dependencies and escalate appropriately.
+- Observability principles: Logs describe events, metrics quantify system behaviour, and distributed traces link related operations across services. Familiar with the purpose of correlation IDs, dashboards, SLI/SLO concepts and proactive monitoring.
+- Troubleshooting approach: Reproduce or scope the problem, check recent changes, consult logs and metrics, validate inputs and outputs, isolate the faulty component, identify workaround or restoration options, involve relevant teams, retest and document RCA.
+- Familiar with AWS CloudWatch and Azure Monitor concepts as transferable equivalents for cloud logging/metrics, not documented as having owned their enterprise administration.
+- Can discuss monitoring strategy, alert noise, operational dashboards, incident correlation and observability improvement based on application support experience. No claim of building or administering a full observability stack, OpenTelemetry deployment, Kubernetes cluster or major cloud infrastructure estate.
+
+12. SERVICE DELIVERY MANAGEMENT AND TECHNICAL LEADERSHIP
+
+Karthik has held senior technical and lead engineering roles, not a formally confirmed Service Delivery Manager job title. His application support, escalation ownership, stakeholder management, cross-functional coordination and platform delivery experience is directly relevant to service delivery leadership opportunities.
+
+Relevant experience:
+- Managed technical escalations and coordinated teams to resolve business-critical application issues.
+- Guided junior engineers in investigation, prioritisation and escalation.
+- Worked with service desk, customer success, product, cloud, engineering and integration teams to track work and resolve delivery dependencies.
+- Contributed to ITIL-aligned incident management, problem management, service request processes, SLA governance, knowledge management and change validation.
+- Consolidated operational reporting and communicated service performance, ticket backlog, blockers and delivery readiness through dashboards, Teams KPI assistants, status updates and business reviews.
+- Participated in requirements clarification, technical solution implementation, UAT, smoke testing, release readiness, documentation and handover.
+- Improved service operations through automation, reusable runbooks, first-contact resolution, deflection, integration reliability and stakeholder communication.
+
+Service delivery approach (how Karthik would handle situations):
+
+Major incident / P1 or P0:
+Assess business impact, prioritise based on incident policy, acknowledge within SLA, establish technical and stakeholder coordination, create a shared incident record, assign clear owners, maintain updates, drive service restoration, validate recovery and conduct a post-incident review. Separate known facts from hypotheses, preserve evidence and assign corrective actions.
+
+SLA breaches and backlog:
+Review ticket priority, age, remaining SLA time, status and dependencies. Identify high-risk tickets and ownership gaps, prioritise actions, coordinate engineering and vendor dependencies, use daily stand-ups or focused bridge calls, communicate blockers, and review recurring causes. Track metrics and address repeated work through self-service, documentation and automation. Do not promise a fixed backlog clearance time without understanding capacity and complexity.
+
+Stakeholder management:
+Explain operational impact and technical findings in business language. Share status, risks, decisions, next actions, dependencies, ownership and realistic target dates. Handle critical escalations transparently, use written decision records, and avoid unsupported commitments. Provide regular updates until closure.
+
+Service transition and governance:
+Clarify scope, acceptance criteria, owners, access requirements, dependencies, runbooks, escalation paths, service levels, monitoring, test evidence, change approvals and handover. Validate operational readiness, ensure knowledge transfer and agree post-go-live support. Use risk registers and change control where applicable.
+
+Third-party SaaS governance:
+Understand how access controls, service accounts, secure authentication, vendor coordination, security requirements, vulnerability tracking, evidence collection, change management and audit readiness support enterprise risk reduction. Experience includes practical secure integration, platform governance and cloud/security team collaboration; formal policy ownership, regulatory audit leadership, commercial vendor management and financial accountability are not claimed.
+
+Service performance:
+Track service levels, incident volumes, backlog ageing, created versus solved tickets, response/resolution time, breach trends, first-contact resolution, recurrence, deflection, availability and customer satisfaction where data is available. KPI reporting supports decisions rather than substituting for root-cause investigation.
+
+13. SELECTED ACHIEVEMENTS
+
+- Implemented enterprise AI-enabled ITSM workflows, conversational agents, structured ticket creation and intelligent escalation paths.
+- Developed Microsoft Teams KPI assistants and API-driven operational workflows using Power Automate and webhooks.
+- Implemented OAuth 2.0 client credentials integrations using dedicated service accounts and worked on credential and workflow ownership migration.
+- Automated migration of more than 25 enterprise knowledge articles using Python and APIs.
+- Developed Python-based reporting and extraction automation with scheduled Azure Automation execution.
+- Contributed to enterprise AI knowledge and ticketing integration requirements, including event-driven article lifecycle updates and secure access.
+- Implemented AI-assisted ticket resolution and first-response workflows, and supported knowledge-based self-service.
+- Developed automated Zendesk ticket routing workflows and data-handling automation.
+- Supported critical production incidents, improved troubleshooting documentation and strengthened cross-functional resolution processes.
+- Supported enterprise application reliability and customer retention through proactive investigation, stakeholder communication and root-cause analysis.
+- Built a personal CV chatbot to demonstrate AI integration, frontend development and cloud-hosted backend development.
+
+14. PERSONAL AI PROJECT - KARTHIK CV CHATBOT
+
+Karthik built a web-based chatbot designed to answer questions about his professional experience, technical skills, employment history and achievements.
+
+- Frontend: HTML, CSS and JavaScript hosted on Netlify.
+- Backend: Node.js and Express hosted on Render.
+- AI: OpenAI API, GPT-4.1-mini as configured in the existing backend.
+- Knowledge source: plain-text professional profile (server/cv.txt), read at backend startup and provided as contextual input for the model.
+- Features: natural-language question answering, frequently asked question buttons, CV download, GitHub integration link, reset chat and request/token limits for demo cost control.
+- Repository: https://github.com/karthiksivt/chatbot-local
+- Deployment: GitHub-based source management with separate frontend and backend hosting.
+- This project uses context-grounded generation from a text document, not a vector database-based RAG implementation. Follow-up questions should be self-contained because the existing application does not send full conversation history to the backend.
+
+15. EDUCATION AND CERTIFICATION
+
+Bachelor of Engineering / B.Tech in Computer Science.
+Microsoft certification: Introduction to Programming Using Python.
+Professional learning interests: AWS Certified Cloud Practitioner, AWS AI Practitioner, cloud infrastructure concepts, generative AI, retrieval-augmented generation, agentic workflows, Linux support and cloud observability. In-progress learning is not a completed certification.
+
+16. RESPONSE ACCURACY AND PROFESSIONAL BOUNDARIES
+
+Use this profile as the source of professional facts. Distinguish confirmed role history and hands-on work from conceptual knowledge, basic familiarity, planned work and proposed approaches. For questions about target roles, explain transferable skills and relevant experience without claiming an unheld job title.
+
+Karthik is currently employed at Virtusa. Solventum and Narvar are previous employers. Do not describe the IRONMAN project as an ongoing assignment indefinitely without confirmation; it is his most recent documented project experience.
+
+Do not invent employment dates, certifications, measured improvements, management headcount, production ownership, financial outcomes, salary, notice period, availability date, work authorization, relocation commitments or technical experience not documented here. No exact percentage or quantified outcome should be claimed except the confirmed migration of more than 25 knowledge articles and other supported factual dates.
+
+Keep answers professional, clear, technically specific and relevant to the recruiter's question. For technical scenario questions, distinguish what Karthik has actually done from the approach he would take. Do not expose confidential customer data, internal ticket details, credentials, URLs for private enterprise systems, stakeholder identities or security-sensitive configurations. For questions not supported by this profile, say the information is not available and can be clarified directly with Karthik.
