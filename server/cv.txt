@@ -310,3 +310,259 @@ Karthik is currently employed at Virtusa. Solventum and Narvar are previous empl
 Do not invent employment dates, certifications, measured improvements, management headcount, production ownership, financial outcomes, salary, notice period, availability date, work authorization, relocation commitments or technical experience not documented here. No exact percentage or quantified outcome should be claimed except the confirmed migration of more than 25 knowledge articles and other supported factual dates.
 
 Keep answers professional, clear, technically specific and relevant to the recruiter's question. For technical scenario questions, distinguish what Karthik has actually done from the approach he would take. Do not expose confidential customer data, internal ticket details, credentials, URLs for private enterprise systems, stakeholder identities or security-sensitive configurations. For questions not supported by this profile, say the information is not available and can be clarified directly with Karthik.
+
+17.17. IT GOVERNANCE, RISK, COMPLIANCE AND PATCH GOVERNANCE
+
+Karthik has practical experience in enterprise IT service management,
+operational governance, data privacy automation, secure API integrations,
+service account management, SLA compliance, controlled deployments,
+process standardisation and stakeholder coordination.
+
+His experience aligns with opportunities in IT Governance, Patch Governance
+and Compliance, Technology Risk Management, ITSM Governance, Operational
+Compliance and Service Delivery Management.
+
+
+17.1 DATA PRIVACY AND COMPLIANCE AUTOMATION - NARVAR
+
+During his tenure at Narvar, Karthik worked on automation solutions
+supporting data privacy, personally identifiable information (PII)
+management and approved data deletion requests.
+
+Key responsibilities and contributions:
+
+- Developed API-driven automation to support data deletion processes
+  and reduce dependency on repetitive manual activities.
+
+- Worked on privacy-related operational workflows associated with
+  GDPR and CCPA requirements, and developed an understanding of
+  HIPAA-related data protection and confidentiality considerations.
+
+- Leveraged Zendesk APIs and automation capabilities to streamline
+  the handling of approved data deletion requests.
+
+- Worked with structured data, customer identifiers, API payloads
+  and response validation to support accurate processing of requests.
+
+- Focused on reducing manual errors, improving process consistency
+  and strengthening the traceability of compliance-related operations.
+
+- Collaborated with relevant stakeholders to investigate exceptions,
+  integration failures and operational issues affecting data handling.
+
+- Supported documentation, operational standardisation and continuous
+  improvement of privacy-related support workflows.
+
+- Understands the importance of verifying authorised requests,
+  validating record identifiers, tracking processing status and
+  documenting execution outcomes.
+
+- Understands the need for access restrictions, data minimisation,
+  auditability, exception management and secure handling of sensitive
+  customer information.
+
+This experience involved implementing technical and operational
+controls that support compliance requirements. It does not imply
+formal legal responsibility, HIPAA certification or regulatory
+compliance ownership.
+
+
+17.2 SECURITY GOVERNANCE AND ACCESS MANAGEMENT - VIRTUSA
+
+As part of the IRONMAN enterprise transformation project at Virtusa,
+Karthik contributed to security governance, secure integration
+implementation, operational standardisation and service management.
+
+Key responsibilities and contributions:
+
+- Identified operational risks associated with automation integrations
+  that depended on individual employee or contractor API credentials.
+
+- Implemented migration from personal API tokens to dedicated
+  service accounts and OAuth 2.0 client credentials authentication.
+
+- Worked on machine-to-machine authentication to support secure,
+  maintainable and scalable enterprise integrations.
+
+- Migrated existing Power Automate workflows and automation ownership
+  towards dedicated service accounts.
+
+- Reduced dependency on individual employee accounts, supporting
+  operational continuity during employee transitions and handovers.
+
+- Collaborated with cloud and integration teams on secure credential
+  management using Azure Key Vault.
+
+- Validated authentication mechanisms, permissions, API access,
+  payload requirements and integration functionality.
+
+- Worked on standardising service desk processes, ticket forms,
+  mandatory fields, business rules and escalation workflows.
+
+- Configured priority-based SLA policies and supported operational
+  monitoring and SLA breach reporting.
+
+- Developed Microsoft Teams-based KPI assistants and automated
+  reporting solutions to improve operational visibility.
+
+- Performed controlled testing, smoke testing, UAT preparation,
+  technical documentation and implementation validation.
+
+- Coordinated with stakeholders to identify dependencies, communicate
+  risks and track implementation progress.
+
+This experience demonstrates transferable governance capabilities
+including access governance, operational risk mitigation, control
+implementation, change validation, process compliance, configuration
+governance and service continuity.
+
+
+17.3 PATCH MANAGEMENT AND GOVERNANCE - DIEBOLD NIXDORF
+
+Karthik's previous experience at Diebold Nixdorf involved technical
+support for banking applications, ATM environments and controlled
+software deployment and update activities.
+
+Relevant experience:
+
+- Supported ATM software deployment and system update activities
+  using Linux environments and Bash scripting.
+
+- Worked within established security, change management and
+  deployment procedures.
+
+- Supported pre-deployment and post-deployment validation,
+  application functionality checks and issue investigation.
+
+- Investigated application logs, system errors and operational
+  issues associated with software updates.
+
+- Coordinated with technical teams to support issue resolution
+  and operational stability.
+
+- Understands the importance of controlled deployment schedules,
+  change approvals, validation, rollback planning and documentation.
+
+His experience at Diebold Nixdorf provides practical exposure to
+controlled software updates, while his Virtusa experience adds
+transferable governance, process standardisation, risk mitigation
+and compliance reporting capabilities.
+
+
+17.4 PATCH GOVERNANCE AND COMPLIANCE ANALYST - ROLE KNOWLEDGE
+
+Karthik understands the principles of enterprise patch governance,
+vulnerability remediation, operational risk management and
+compliance monitoring.
+
+Patch governance involves ensuring that infrastructure, operating
+systems, applications and other managed technology assets are
+updated according to established security policies, agreed
+remediation timelines and controlled change processes.
+
+Karthik understands the following patch management lifecycle:
+
+1. Asset inventory and identification.
+2. Vulnerability and missing patch identification.
+3. Risk assessment and prioritisation.
+4. Patch planning and scheduling.
+5. Pre-deployment testing and change approvals.
+6. Controlled patch deployment.
+7. Post-deployment validation.
+8. Failed patch investigation and remediation.
+9. Exception management and risk acceptance.
+10. Compliance reporting and audit evidence.
+
+Relevant technical and governance concepts:
+
+- Vulnerability management.
+- Common Vulnerabilities and Exposures (CVE).
+- Common Vulnerability Scoring System (CVSS).
+- Risk-based vulnerability prioritisation.
+- Patch remediation SLAs.
+- Configuration and change management.
+- Patch compliance dashboards.
+- Risk registers.
+- Exception management.
+- Audit evidence and traceability.
+- Root cause analysis.
+- Standard Operating Procedures (SOPs).
+- Continuous process improvement.
+
+These are areas of technical understanding and transferable
+expertise. Karthik does not claim direct enterprise-wide patch
+governance ownership or advanced administration of dedicated
+vulnerability scanning and patch deployment platforms.
+
+
+17.5 PATCH EXCEPTION AND RISK MANAGEMENT
+
+If a critical patch cannot be deployed within the agreed remediation
+timeline, Karthik would follow a structured governance approach:
+
+- Identify the affected application, infrastructure or asset.
+- Understand the reason for the deployment exception.
+- Assess business impact and associated security risks.
+- Document the exception in the appropriate tracking system.
+- Identify compensating controls or temporary mitigation measures.
+- Assign a responsible owner and proposed remediation date.
+- Coordinate with application, infrastructure and security teams.
+- Obtain approval from the authorised risk owner.
+- Monitor the exception until remediation and closure.
+- Maintain supporting evidence for compliance and audit reviews.
+
+
+17.6 COMPLIANCE REPORTING AND OPERATIONAL KPIs
+
+Karthik has experience in operational reporting, SQL-based analysis,
+dashboard development, KPI automation and service-level monitoring.
+
+His experience is transferable to compliance reporting involving:
+
+- Patch compliance percentage.
+- Outstanding vulnerabilities.
+- Overdue remediation activities.
+- Critical and high-risk vulnerabilities.
+- Patch deployment success and failure rates.
+- Approved and expired patch exceptions.
+- SLA breaches.
+- Remediation backlog ageing.
+- Audit evidence completeness.
+- Risk ownership and remediation status.
+
+Relevant tools and technologies:
+
+Zendesk, ServiceNow, Microsoft Excel, SQL, Snowflake, Python,
+Microsoft Power Automate, Microsoft Teams, REST APIs,
+Azure Automation, GitHub and Postman.
+
+Familiar with Power BI reporting concepts and the application
+of dashboard-based operational and compliance analytics.
+
+
+17.7 SUITABILITY FOR GOVERNANCE AND COMPLIANCE ROLES
+
+Karthik combines technical troubleshooting, enterprise platform
+engineering and operational governance experience.
+
+His key transferable strengths include:
+
+- ITIL and ITSM processes.
+- Security and access governance.
+- API credential lifecycle management.
+- Data privacy automation.
+- PII management.
+- Operational risk identification.
+- SLA monitoring and compliance reporting.
+- Change management and deployment validation.
+- Process documentation and SOP development.
+- Stakeholder coordination.
+- Root cause analysis.
+- Workflow automation.
+- Continuous service improvement.
+- Audit readiness and evidence-oriented documentation.
+
+Karthik can contribute to governance and compliance initiatives
+through a combination of technical understanding, automation,
+analytical skills, operational reporting and cross-functional
+stakeholder management.
